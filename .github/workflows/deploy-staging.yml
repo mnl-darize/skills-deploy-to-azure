@@ -10,7 +10,7 @@ env:
   ### Replace <username> with GitHub username ###
   ###############################################
   DOCKER_IMAGE_NAME: mnl-azure-ttt
-  AZURE_WEBAPP_NAME: mnl-ttt-app
+  AZURE_WEBAPP_NAME: mnl-darize-ttt-app
   ###############################################
 
 jobs:
