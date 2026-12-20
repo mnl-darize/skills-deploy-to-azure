@@ -11,8 +11,6 @@ env:
   ###############################################
   DOCKER_IMAGE_NAME: mnl-azure-ttt
   AZURE_WEBAPP_NAME: mnl-darize-ttt-app
-  ###############################################
-
 jobs:
   build:
     if: contains(github.event.pull_request.labels.*.name, 'stage')
